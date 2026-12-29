@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "projects": 19,
- "stars": 278,
- "forks": 78,
+ "stars": 280,
+ "forks": 79,
  "top_repo": {
   "name": "prokbot-plus",
-  "stars": 209
+  "stars": 210
  },
  "contributions": 641,
  "longest_streak": 13,
@@ -14,31 +14,31 @@
  "languages": [
   {
    "name": "JavaScript",
-   "share": 0.3643098721144426
+   "share": 0.36431679152999497
   },
   {
    "name": "Python",
-   "share": 0.29221586756132284
+   "share": 0.2922209309355154
   },
   {
    "name": "Kotlin",
-   "share": 0.08975297321095566
+   "share": 0.08974984199813656
   },
   {
    "name": "TypeScript",
-   "share": 0.06907827614880827
+   "share": 0.06907586621433968
   },
   {
    "name": "CSS",
-   "share": 0.05419370504223125
+   "share": 0.054191814385934615
   },
   {
    "name": "Rust",
-   "share": 0.029028818994767096
+   "share": 0.02902780626608627
   },
   {
    "name": null,
-   "share": 0.10142048692747224
+   "share": 0.10141694866999257
   }
  ],
  "weeks": [
